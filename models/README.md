@@ -22,3 +22,7 @@
   https://sketchfab.com/3d-models/2024-tesla-model-3-fd22be415215453693d67e33aa7812d0. Used
   unchanged; the app shows this credit on screen. (The `textures/` folder next to it is a copy of the
   textures already inside the .glb and isn't needed.)
+- `car-trailer.glb`: "Car trailer model game ready for free PBR" by DynamicSAV
+  (https://sketchfab.com/dynamicsav), licensed CC-BY-4.0. Source:
+  https://sketchfab.com/3d-models/car-trailer-model-game-ready-for-free-pbr-f254b5c289dd4a318d11672cdc218aa2.
+  Used unchanged (file renamed); the app shows this credit on screen.
