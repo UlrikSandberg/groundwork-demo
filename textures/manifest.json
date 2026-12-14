@@ -1,0 +1,104 @@
+{
+  "brick": {
+    "source": "https://ambientcg.com/a/Bricks101",
+    "license": "CC0",
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "render": {
+    "source": "https://ambientcg.com/a/Plaster001",
+    "license": "CC0",
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "timber-cladding": {
+    "source": "https://ambientcg.com/a/WoodSiding008",
+    "license": "CC0",
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "roof-tiles": {
+    "source": "https://ambientcg.com/a/RoofingTiles013A",
+    "license": "CC0",
+    "size": 2.9,
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "roof-membrane": {
+    "source": "https://ambientcg.com/a/Asphalt033",
+    "license": "CC0",
+    "size": 2.5,
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "wood-floor": {
+    "source": "https://ambientcg.com/a/WoodFloor040",
+    "license": "CC0",
+    "size": 1.9,
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "paving": {
+    "source": "https://ambientcg.com/a/PavingStones128",
+    "license": "CC0",
+    "size": 3.5,
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "grass": {
+    "source": "https://ambientcg.com/a/Grass001",
+    "license": "CC0",
+    "size": 1.4,
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "meadow": {
+    "source": "https://ambientcg.com/a/Grass004",
+    "license": "CC0",
+    "size": 1.4,
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "hedge": {
+    "source": "https://ambientcg.com/a/Moss002",
+    "license": "CC0",
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "gravel": {
+    "source": "https://ambientcg.com/a/Gravel022",
+    "license": "CC0",
+    "size": 1,
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "corten": {
+    "source": "https://ambientcg.com/a/Rust004",
+    "license": "CC0",
+    "size": 1,
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  }
+}
