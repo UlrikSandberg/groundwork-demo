@@ -100,5 +100,29 @@
     "color": "color.jpg",
     "normal": "normal.jpg",
     "roughness": "roughness.jpg"
+  },
+  "oak-planks": {
+    "source": "https://ambientcg.com/a/Wood098",
+    "license": "CC0",
+    "composed": "oak planks 26 cm wide, random lengths (composed from Wood098)",
+    "repeat": [
+      4.16,
+      2.08
+    ],
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
+  },
+  "marble-tiles": {
+    "source": "https://ambientcg.com/a/Marble012",
+    "license": "CC0",
+    "composed": "grey marble-look tiles 60 x 60 cm (composed from Marble012)",
+    "repeat": [
+      2.4,
+      2.4
+    ],
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg"
   }
 }
