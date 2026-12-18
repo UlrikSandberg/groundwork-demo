@@ -19,6 +19,17 @@ npm run textures        # 1K JPG
 npm run textures -- 2K  # sharper, ~4x larger
 ```
 
+`npm run textures` also builds two floor textures that ambientCG doesn't have ready-made
+(`scripts/compose-textures.mjs`, run on its own with `node scripts/compose-textures.mjs`). It uses
+headless Chrome, so set `CHROME_PATH` if Chrome isn't found:
+
+- **`oak-planks`:** 26 cm oak planks of random lengths with fine joints, cut from Wood098. One repeat
+  is 8 planks across (2.08 m) and 4.16 m long.
+- **`marble-tiles`:** grey 60 × 60 cm marble-look tiles with white veins and 2 mm grout, cut from
+  Marble012. One repeat is 4 × 4 tiles (2.4 m).
+
+A fixed random seed means every run produces the same images.
+
 ## Manual download
 
 All textures are **CC0** from [ambientCG](https://ambientcg.com):
