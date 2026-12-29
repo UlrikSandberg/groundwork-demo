@@ -122,5 +122,25 @@
     "color": "color.jpg",
     "normal": "normal.jpg",
     "roughness": "roughness.jpg"
+  },
+  "belvedere-quartzite": {
+    "source": "assets/textures/belvedere-quartzite.jpg",
+    "license": "own photo",
+    "composed": "Belvedere quartzite: black with white to gold veins (a photo)",
+    "repeat": [
+      3.2,
+      1.73
+    ],
+    "color": "photo.jpg"
+  },
+  "jadore-quartzite": {
+    "source": "assets/textures/jadore-quartzite.jpg",
+    "license": "own photo",
+    "composed": "J'adore quartzite: green to blue-green with grey, rust and gold veins (a photo)",
+    "repeat": [
+      3.2,
+      1.92
+    ],
+    "color": "photo.jpg"
   }
 }
