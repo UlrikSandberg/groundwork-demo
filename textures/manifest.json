@@ -7,6 +7,54 @@
     "roughness": "roughness.jpg",
     "ao": "ao.jpg"
   },
+  "brick-brown": {
+    "source": "https://ambientcg.com/a/Bricks057",
+    "license": "CC0",
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "brick-yellow": {
+    "source": "https://ambientcg.com/a/Bricks105",
+    "license": "CC0",
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "brick-greige": {
+    "source": "https://ambientcg.com/a/Bricks053",
+    "license": "CC0",
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "brick-dark": {
+    "source": "https://ambientcg.com/a/Bricks056",
+    "license": "CC0",
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "brick-grey": {
+    "source": "https://ambientcg.com/a/Bricks061",
+    "license": "CC0",
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
+  "brick-white": {
+    "source": "https://ambientcg.com/a/Bricks019",
+    "license": "CC0",
+    "color": "color.jpg",
+    "normal": "normal.jpg",
+    "roughness": "roughness.jpg",
+    "ao": "ao.jpg"
+  },
   "render": {
     "source": "https://ambientcg.com/a/Plaster001",
     "license": "CC0",
